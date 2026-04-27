@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Success</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f5f7fb;
+}
+
+.box{
+    width:40%;
+    margin:100px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+h2{
+    color:#28a745;
+}
+
+.btn{
+    display:inline-block;
+    padding:10px 18px;
+    background:#007bff;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    margin-top:15px;
+}
+
+.btn:hover{
+    background:#0056b3;
+}
+</style>
+
+</head>
+<body>
+
+<div class="box">
+    <h2>Add Student Successfully !</h2>
+    <a href="{% url 'create' %}" class="btn">Add Another Student</a>
+</div>
+
+</body>
+</html>
